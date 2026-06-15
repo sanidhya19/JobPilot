@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+apscheduler
+sqlalchemy
+playwright
+httpx
+google-auth
+google-auth-oauthlib
+google-api-python-client
+python-dotenv
+python-multipart
+pydantic-settings
+aiofiles
+
+# LLM providers — install only what you need
+groq
+# anthropic
+# openai
+# google-generativeai
